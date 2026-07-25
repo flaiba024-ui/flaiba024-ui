@@ -1,75 +1,88 @@
-# 👋 Hi, I'm Laiba Arshad
 
-## Computer Science Student • AI Automation Learner
+# 👋 Hi, I'm **Laiba Arshad**
 
-Welcome to my GitHub! I'm currently learning **AI Automation, AI Agents,
-Python, and n8n** by building practical projects and sharing my
-progress.
+> ### Computer Science Student • AI Automation Learner • Building AI Agents
 
-------------------------------------------------------------------------
+![Profile Views](https://komarev.com/ghpvc/?username=flaiba024-ui&label=Profile%20Views&color=0e75b6&style=flat)
+![GitHub followers](https://img.shields.io/github/followers/flaiba024-ui?label=Followers&style=flat)
+![GitHub User's stars](https://img.shields.io/github/stars/flaiba024-ui?affiliations=OWNER&style=flat)
 
-## 🚀 Current Focus
+---
 
--   🤖 AI Automation
--   🧠 AI Agents
--   🐍 Python
--   ⚡ n8n Workflows
--   🔗 APIs
--   💬 OpenAI
+## 🚀 About Me
 
-------------------------------------------------------------------------
+I'm a **Computer Science student** from **Pakistan** with a growing interest in **AI Automation**, **AI Agents**, and **Python**.
 
-## 🛠 Tech Stack
+I'm currently learning by building practical projects with **n8n**, **OpenAI**, and GitHub, documenting my progress along the way.
 
--   Python
--   Git & GitHub
--   n8n
--   OpenAI
--   VS Code
+**Career Goal:** Become an AI Automation Engineer by building real-world AI solutions.
 
-------------------------------------------------------------------------
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
 
 ## 📚 Currently Learning
 
--   AI Automation
--   Agentic AI
--   Python
--   Prompt Engineering
--   Workflow Automation
--   REST APIs
+- 🤖 AI Automation
+- 🧠 AI Agents
+- 🐍 Python
+- ⚡ n8n Workflows
+- 🔗 APIs & Webhooks
+- 💬 Prompt Engineering
 
-------------------------------------------------------------------------
+---
 
 ## 📌 Featured Project
 
 ### 🤖 AI Learning Chatbot
 
-My first AI chatbot built with **n8n**, **OpenAI**, and **Simple
-Memory**.
+Built using:
 
-Repository: - https://github.com/flaiba024-ui/ai-learning-chatbot
+- n8n
+- OpenAI Chat Model
+- AI Agent
+- Simple Memory
 
-------------------------------------------------------------------------
+Repository:
+- https://github.com/flaiba024-ui/ai-learning-chatbot
 
-## 📈 GitHub Stats
+---
 
-![GitHub
-Stats](https://github-readme-stats.vercel.app/api?username=flaiba024-ui&show_icons=true&theme=tokyonight)
+## 🎯 2026 Goals
 
-![Top
-Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=flaiba024-ui&layout=compact&theme=tokyonight)
+- ✅ Build AI Learning Chatbot
+- ⏳ Build PDF Chat Assistant
+- ⏳ Build Email Automation Agent
+- ⏳ Build Research Assistant
+- ⏳ Learn Python for AI Automation
+- ⏳ Grow an AI-focused GitHub Portfolio
 
-![GitHub
-Streak](https://github-readme-streak-stats.herokuapp.com/?user=flaiba024-ui&theme=tokyonight)
+---
 
-------------------------------------------------------------------------
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=flaiba024-ui&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=flaiba024-ui&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=flaiba024-ui&theme=tokyonight)
+
+---
 
 ## 🌐 Connect With Me
 
--   LinkedIn: https://www.linkedin.com/in/laiba-arshad-27ab0230b
--   GitHub: https://github.com/flaiba024-ui
+- 💼 LinkedIn: https://www.linkedin.com/in/laiba-arshad-27ab0230b
+- 💻 GitHub: https://github.com/flaiba024-ui
 
-------------------------------------------------------------------------
+---
 
-> **Building AI automation projects one workflow at a time.**
-
+> **"Learning one project at a time. Building a future in AI Automation."** 🚀
