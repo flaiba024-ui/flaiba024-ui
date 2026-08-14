@@ -57,17 +57,6 @@ My first AI chatbot built using **n8n**, **OpenAI**, and **Simple Memory**.
 
 ---
 
-## 🎯 2026 Goals
-
-- ✅ Build AI Learning Chatbot
-- 🔄 Build AI PDF Chatbot
-- 🔄 Build Email Automation Agent
-- 🔄 Learn Python for AI Automation
-- 🔄 Build 10+ AI Automation Projects
-- 🔄 Secure an AI Automation Internship
-
----
-
 ## 📊 GitHub Stats
 
 > If these cards don't load, GitHub Readme Stats may be temporarily unavailable.
