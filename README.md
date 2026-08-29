@@ -67,6 +67,20 @@ AI-powered invoice processing workflow built with **n8n** that extracts invoice 
 
 🔗 [View Repository](https://github.com/flaiba024-ui/ai-invoice-automation)
 
+### 📧 AI Gmail Support Agent
+
+AI-powered customer support automation built using **n8n**, **OpenAI**, **Pinecone**, and **Gmail**. It automatically understands incoming customer questions, retrieves relevant information from a knowledge base, and generates helpful email responses.
+
+**Features**
+
+* AI-powered customer support
+* Knowledge base integration with Pinecone
+* OpenAI-powered response generation
+* Automatic Gmail responses
+* n8n workflow automation
+
+🔗 [View Repository](https://github.com/flaiba024-ui/gmail-support-agent)
+
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/laiba-arshad-27ab0230b)
